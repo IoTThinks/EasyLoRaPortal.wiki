@@ -12,3 +12,7 @@
 ## 3. Integrations
 ### [3.1 Uplinks](...)
 ### [3.2 Downlinks](...)
+
+## 4. Server management
+### [4.1 Installation](...)
+### [4.2 Maintenance](...)

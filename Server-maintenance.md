@@ -1,0 +1,1 @@
+* Log files: watch tail -f  /var/log/thingsboard/thingsboard.log

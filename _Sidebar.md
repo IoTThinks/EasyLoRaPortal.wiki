@@ -15,4 +15,4 @@
 
 ## 4. Server management
 ### [4.1 Installation](...)
-### [4.2 Maintenance](..wiki/Server-maintenance)
+### [4.2 Maintenance](../wiki/Server-maintenance)

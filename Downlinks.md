@@ -6,6 +6,6 @@
 ### 1.2 From gateway to node
 * {"device":"DeviceID","data":{"id":207,"method":"setP1","params":false}}
 * device is received node (aka. dst) 
-* Only process message with its own DeviceID
+* Only process message with its own DeviceID. To drop message if DeviceID is not matched.
 * Keep "id" to response back.
 * To process message with received "method" and "params"

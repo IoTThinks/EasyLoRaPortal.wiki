@@ -1,9 +1,9 @@
-## Portal Control Widget sends control message to node
-### From Portal to gateway
+## 1. Portal Control Widget sends control message to node
+### 1.1 From Portal to gateway
 * [Topic: v1/gateway/rpc]
 * {"device":"DeviceID","data":{"id":207,"method":"setP1","params":false}}
 
-### From gateway to node
+### 1.2 From gateway to node
 * {"device":"DeviceID","data":{"id":207,"method":"setP1","params":false}}
 * device is received node (aka. dst) 
 * Only process message with its own DeviceID

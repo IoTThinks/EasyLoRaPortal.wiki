@@ -1,3 +1,3 @@
 ## Portal Control Widget sends control message to gateway
 * [Topic: v1/gateway/rpc]
-* {"device":"Device C","data":{"id":207,"method":"setValue","params":false}}
+* {"device":"DeviceID","data":{"id":207,"method":"setValue","params":false}}

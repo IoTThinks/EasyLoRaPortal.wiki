@@ -9,3 +9,12 @@
 * Only process message with its own DeviceID. To drop message if DeviceID is not matched.
 * Keep "id" to response back.
 * To process message with received "method" and "params"
+
+## 2. From Portal RPC Shell to Node
+### 2.1 From Portal to gateway
+* [Topic: v1/gateway/rpc]
+* {"device":"Device C","data":{"id":147,"method":"getTermInfo"}}
+
+### 2.2 From Gateway to Node
+* {"device":"Device C","data":{"id":147,"method":"getTermInfo"}}
+* To response ChipID?

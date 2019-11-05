@@ -20,6 +20,8 @@
 * To response ChipID?
 
 ## 3. From Portal RPC Shell command to Node
+Ref: https://github.com/thingsboard/thingsboard/issues/741
+
 ### 3.1 From Portal to gateway
 * [Topic: v1/gateway/rpc]
 * {"device":"Device C","data":{"id":50,"method":"sendCommand","params":{"command":"p1 off"}}}

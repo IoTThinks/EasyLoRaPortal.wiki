@@ -19,7 +19,7 @@
 * {"device":"Device C","data":{"id":147,"method":"getTermInfo"}}
 * To response ChipID?
 
-## 3. From Portal RPC Shell command to Node
+## 3. From Portal RPC Shell to Node
 Ref: https://github.com/thingsboard/thingsboard/issues/741
 
 ### 3.1 From Portal to gateway
@@ -31,7 +31,7 @@ Ref: https://github.com/thingsboard/thingsboard/issues/741
 * To keep "id" to response
 * To process method "sendCommand" and actually "command"
 
-## 4. From Portal RPC Debug Terminal command to Node
+## 4. From Portal RPC Debug Terminal to Node
 ### 4.1 From Portal to gateway
 * [Topic: v1/gateway/rpc]
 * Key in "p1 on"

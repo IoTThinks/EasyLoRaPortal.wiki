@@ -32,10 +32,12 @@ Ref: https://github.com/thingsboard/thingsboard/issues/741
 * To process method "sendCommand" and actually "command"
 
 ## 4. From Portal RPC Debug Terminal to Node
+Equivalent to commands issued by Control Widgets.
+
 ### 4.1 From Portal to gateway
 * [Topic: v1/gateway/rpc]
-* Key in "p1 on"
-* {"device":"Device C","data":{"id":251,"method":"p1","params":"on"}}
+* Key in "setP1 false"
+* {"device":"Device C","data":{"id":251,"method":"setP1","params":"false"}}
 
 ### 4.2 From Gateway to Node
 * To be done

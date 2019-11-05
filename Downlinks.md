@@ -28,3 +28,12 @@
 * {"device":"Device C","data":{"id":50,"method":"sendCommand","params":{"command":"p1 off"}}}
 * To keep "id" to response
 * To process method "sendCommand" and actually "command"
+
+## 4. From Portal RPC Debug Terminal command to Node
+### 4.1 From Portal to gateway
+* [Topic: v1/gateway/rpc]
+* Key in "p1 on"
+* {"device":"Device C","data":{"id":251,"method":"p1","params":"on"}}
+
+### 4.2 From Gateway to Node
+* To be done

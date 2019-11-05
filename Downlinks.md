@@ -23,11 +23,12 @@
 Ref: https://github.com/thingsboard/thingsboard/issues/741
 
 ### 3.1 From Portal to gateway
+* Key in "setP1 false"
 * [Topic: v1/gateway/rpc]
-* {"device":"Device C","data":{"id":50,"method":"sendCommand","params":{"command":"p1 off"}}}
+* {"device":"Device C","data":{"id":50,"method":"sendCommand","params":{"command":"setP1 false"}}}
 
 ### 3.2 From Gateway to Node
-* {"device":"Device C","data":{"id":50,"method":"sendCommand","params":{"command":"p1 off"}}}
+* {"device":"Device C","data":{"id":50,"method":"sendCommand","params":{"command":"setP1 false"}}}
 * To keep "id" to response
 * To process method "sendCommand" and actually "command"
 

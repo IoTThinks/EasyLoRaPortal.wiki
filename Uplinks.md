@@ -10,7 +10,7 @@
 
 ## 2. Node sends Telemetry to Portal
 ## 2.1 Node sends Telemetry to Gateway
-* {"DeviceID":{"temp":"30", "humid":80}}
+* src:"DeviceID":"temp":"30", "humid":80
 * DeviceID is ChipID of node.
 
 ## 2.2 Gateway sends Telemetry to portal

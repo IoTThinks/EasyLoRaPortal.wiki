@@ -1,11 +1,11 @@
 ## 1. Node sends Attribute to Portal
 ## 1.1 Node sends Attribute to Gateway
-* {"DeviceID":{"temp":"30", "humid":80}}
+* {"DeviceID":{"temp":30, "humid":80}}
 * DeviceID is ChipID of node.
 
 ## 1.2 Gateway sends Attribute to portal
 * [Topic: v1/gateway/attributes]
-* {"DeviceID":{"temp":"30", "humid":80}}
+* {"DeviceID":{"temp":30, "humid":80}}
 * DeviceID is device name in portal
 
 ## 2. Node sends Telemetry to Portal

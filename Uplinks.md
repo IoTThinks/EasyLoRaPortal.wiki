@@ -3,7 +3,7 @@
 * {"DeviceID":{"temp":"30", "humid":80}}
 * DeviceID is ChipID of node.
 
-## 1.2 Gateway sends Attribute to portal
+## 1.2 Gateway sends Telemetry to portal
 * [Topic: v1/gateway/attributes]
 * {"DeviceID":{"temp":"30", "humid":80}}
 * DeviceID is device name in portal

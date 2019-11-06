@@ -14,4 +14,4 @@
 * DeviceID is ChipID of node.
 
 ## 2.2 Gateway sends Telemetry to portal
-* TBD
+* Gateway to patch rssi and snr at the end of receive LoRa message: src:"DeviceID", "temp":30, "humid":80, "rssi":-70, "snr":10

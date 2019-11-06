@@ -15,3 +15,4 @@
 
 ## 2.2 Gateway sends Telemetry to portal
 * Gateway to add rssi and snr: src:"DeviceID", "temp":30, "humid":80, "rssi":-70, "snr":10
+* Gateway to form ThingsBoard Telemetry packet with data "temp":30, "humid":80, "rssi":-70, "snr":10

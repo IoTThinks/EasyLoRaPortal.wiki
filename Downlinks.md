@@ -47,7 +47,7 @@ Equivalent to commands issued by Control Widgets.
 * {"device":"Device C","data":{"id":251,"method":"setP1","params":"false"}}
 
 ### 4.2 From Gateway to Node
-* "dst":"Device C","id":251,"method":"setP1","param":"false"
+* "dst":"Device C","id":251,"method":"setP1","params":"false"
 
 ### 4.3 From Node back to gateway
 * "src":"Device C","id":251, "data":{"success": true}

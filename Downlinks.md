@@ -50,7 +50,7 @@ Equivalent to commands issued by Control Widgets.
 * dst:"Device C",id:251,method:"setP1",param:"false"
 
 ### 4.3 From Node back to gateway
-* src:"Device C",id:251, data:"3001"
+* src:"Device C",id:251, data:"301"
 
 ### 4.4 From gateway back to portal
-* {"device": "Device C", "id": 251, "data": {"success": true}}
+* {"device": "Device C", "id": 251, "data": "301"}

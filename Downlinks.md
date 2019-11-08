@@ -51,6 +51,7 @@ Equivalent to commands issued by Control Widgets.
 
 ### 4.3 From Node back to gateway
 * "src":"Device C","id":251, "data":{"success": true}
+* data is string or json string
 
 ### 4.4 From gateway back to portal
 * {"device": "Device C", "id": 251, "data": {"success": true}}

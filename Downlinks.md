@@ -10,7 +10,13 @@
 * Keep "id" to response back.
 * To process message with received "method" and "params"
 
-## 2. From Portal RPC Shell to Node
+### 1.3 From node back to gateway
+TBD
+
+### 1.4 From gateway back to Portal
+TBD
+
+## 2. Term Info - From Portal RPC Shell to Node (Not in used)
 ### 2.1 From Portal to gateway
 * [Topic: v1/gateway/rpc]
 * {"device":"Device C","data":{"id":147,"method":"getTermInfo"}}
@@ -19,7 +25,7 @@
 * {"device":"Device C","data":{"id":147,"method":"getTermInfo"}}
 * To response ChipID?
 
-## 3. From Portal RPC Shell to Node
+## 3. From Portal RPC Shell to Node (Not in used)
 Ref: https://github.com/thingsboard/thingsboard/issues/741
 
 ### 3.1 From Portal to gateway
@@ -42,3 +48,9 @@ Equivalent to commands issued by Control Widgets.
 
 ### 4.2 From Gateway to Node
 * To be done
+
+### 4.3 From Node back to gateway
+TBD
+
+### 4.4 From gateway back to portal
+TBD

@@ -47,10 +47,10 @@ Equivalent to commands issued by Control Widgets.
 * {"device":"Device C","data":{"id":251,"method":"setP1","params":"false"}}
 
 ### 4.2 From Gateway to Node
-* To be done
+* dst:"Device C",id:251,method:"setP1",param:"false"
 
 ### 4.3 From Node back to gateway
-TBD
+* src:"Device C",id:251, data:"3001"
 
 ### 4.4 From gateway back to portal
-TBD
+* {"device": "Device C", "id": 251, "data": {"success": true}}

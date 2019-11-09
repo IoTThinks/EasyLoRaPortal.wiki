@@ -57,3 +57,10 @@ Equivalent to commands issued by Control Widgets.
 
 ### 4.4 From gateway back to portal
 * {"device": "Device C", "id": 251, "data": {"success": true}}
+
+## 5. Gateway to poll node for telemetry data
+### 5.1 Gateway to send polling request
+* * "dst":"Device C","id":251,"method":"poll","params":"tmt"
+
+### 5.2 Node to reply gateway with telemetry data
+* "src":"Device C","id":251, "act":"tmt", "data":{"temp":301,"humid":90}

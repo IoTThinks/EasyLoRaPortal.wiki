@@ -50,7 +50,9 @@ Equivalent to commands issued by Control Widgets.
 * "dst":"Device C","id":251,"method":"setP1","params":"false"
 
 ### 4.3 From Node back to gateway
-* "src":"Device C","id":251, "data":{"success": true}
+* RPC response: "src":"Device C","id":251, act:"rpc", "data":{"success": true}
+* Attribute response: "src":"Device C","id":251, "act":"att", "data":{"p1":"true","p2":"false"}
+* Telemetry response: "src":"Device C","id":251, "act":"tmt", "data":{"temp":301,"humid":90}
 * data is string or json string
 
 ### 4.4 From gateway back to portal

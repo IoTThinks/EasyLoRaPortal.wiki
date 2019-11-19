@@ -10,6 +10,7 @@
 ### [2.2 HTTP APIs](../wiki/HTTP_API)
 
 ## 3. Integrations
+### [3.1 Node provisioning](../wiki/Node-provisioning)
 ### [3.1 Uplinks](../wiki/Uplinks)
 ### [3.2 Downlinks](../wiki/Downlinks)
 

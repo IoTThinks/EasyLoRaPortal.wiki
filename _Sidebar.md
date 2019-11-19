@@ -11,8 +11,8 @@
 
 ## 3. Integrations
 ### [3.1 Node provisioning](../wiki/Node-provisioning)
-### [3.1 Uplinks](../wiki/Uplinks)
-### [3.2 Downlinks](../wiki/Downlinks)
+### [3.2 Uplinks](../wiki/Uplinks)
+### [3.3 Downlinks](../wiki/Downlinks)
 
 ## 4. Server management
 ### [4.1 Installation](../wiki/Installation)

@@ -1,6 +1,7 @@
 ## Operation
 * Start service: sudo service thingsboard start
 * Auto start service: sudo update-rc.d thingsboard enable
+* Check Postgres: service postgresql status
 
 ## Maintenance
 * Configuration file: /etc/thingsboard/conf/thingsboard.yml

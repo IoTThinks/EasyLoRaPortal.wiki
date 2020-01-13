@@ -1,5 +1,6 @@
 ## Operation
 * Start service: sudo service thingsboard start
+* Auto start service: sudo update-rc.d thingsboard enable
 
 ## Maintenance
 * Configuration file: /etc/thingsboard/conf/thingsboard.yml

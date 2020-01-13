@@ -1,5 +1,5 @@
 ## Operation
-* Start service: net start thingsboard
+* Start service: sudo service thingsboard start
 
 ## Maintenance
 * Configuration file: /etc/thingsboard/conf/thingsboard.yml

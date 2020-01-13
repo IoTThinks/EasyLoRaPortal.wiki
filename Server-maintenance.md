@@ -1,3 +1,6 @@
+## Operation
+* Start service: net start thingsboard
+
 ## Maintenance
 * Configuration file: /etc/thingsboard/conf/thingsboard.yml
 * Log files: watch tail -f  /var/log/thingsboard/thingsboard.log

@@ -20,6 +20,7 @@ Start services
 * Error log: cat /var/log/thingsboard/thingsboard.log | grep ERROR
 
 ## Upgrade
+* Release notes: https://github.com/thingsboard/thingsboard/releases
 * Backup configuration file: sudo cp /etc/thingsboard/conf/thingsboard.yml /etc/thingsboard/conf/thingsboard.yml.bak2.4.1
 * Upgrade instruction: https://thingsboard.io/docs/user-guide/install/upgrade-instructions/#ubuntucentos-18
 

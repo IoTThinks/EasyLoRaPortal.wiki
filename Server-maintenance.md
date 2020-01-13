@@ -8,4 +8,5 @@
 * Error log: cat /var/log/thingsboard/thingsboard.log | grep ERROR
 
 ## Upgrade
+* Backup configuration file: sudo cp /etc/thingsboard/conf/thingsboard.yml /etc/thingsboard/conf/thingsboard.yml.bak2.4.1
 * Upgrade instruction: https://thingsboard.io/docs/user-guide/install/upgrade-instructions/#ubuntucentos-18

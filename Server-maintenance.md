@@ -1,8 +1,18 @@
 ## Operation
-* Start service: sudo service thingsboard start
-* Auto start service: sudo update-rc.d thingsboard enable
-* Check Postgres DB: service postgresql status
-* Check Cassandra DB: service cassandra status
+Set auto start
+* sudo update-rc.d postgresql enable
+* sudo update-rc.d cassandra enable
+* sudo update-rc.d thingsboard enable
+
+Check server status
+* service postgresql status
+* service cassandra status
+* service thingsboard status
+
+Start services
+* sudo service postgresql start
+* sudo service cassandra start
+* sudo service thingsboard start
 
 ## Maintenance
 * Configuration file: /etc/thingsboard/conf/thingsboard.yml

@@ -18,6 +18,7 @@ Start services
 * Configuration file: /etc/thingsboard/conf/thingsboard.yml
 * Log files: watch tail -f  /var/log/thingsboard/thingsboard.log
 * Error log: cat /var/log/thingsboard/thingsboard.log | grep ERROR
+* Purge data: https://github.com/thingsboard/thingsboard/issues/647
 
 ## Upgrade
 * Release notes: https://github.com/thingsboard/thingsboard/releases

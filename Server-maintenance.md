@@ -34,3 +34,6 @@ Notes:
     `type: "${DATABASE_TS_TYPE:cassandra}"`
 * `sudo /usr/share/thingsboard/bin/install/upgrade.sh --fromVersion=2.4.2`
 * sudo service thingsboard start
+
+Execute script to migrate latest timeseries data from Cassandra to PostgreSQL
+* sudo /usr/share/thingsboard/bin/install/upgrade.sh --fromVersion=3.0.1-cassandra

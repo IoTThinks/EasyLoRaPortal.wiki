@@ -28,7 +28,7 @@ Start services
 Notes:
 * MUST backup current sudo cp /etc/thingsboard/conf/thingsboard.yml
 * wget https://github.com/thingsboard/thingsboard/releases/download/v2.4.3/thingsboard-2.4.3.deb
-* `sudo dpkg -i thingsboard-2.4.3.deb `=> To choose new configuration file
+* `sudo dpkg -i thingsboard-2.4.3.deb `=> To choose new configuration file (Y or I)
 * TO CHANGE NEW **/etc/thingsboard/conf/thingsboard.yml** WITH DATABASE TYPES AND DATABASE PASSWORD
 ` ts:`
     `type: "${DATABASE_TS_TYPE:cassandra}"`
